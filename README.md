@@ -1,45 +1,24 @@
 # WealthAgent for Claude
 
-[WealthAgent for Claude](claude/README.md) contains seven workflows and a
-read-only connection to WealthAgent. Customer connections are unavailable
-during preview. This repository is dedicated to Claude. The `claude/` folder
-is the entire installable plugin. Developer tooling stays outside it.
+**Preview · Customer connections are currently unavailable.**
 
-## Validate and package
+Ask Claude about your saved Canadian retirement plans in chat, Cowork or
+Claude Code. You can trace a change in cash flow, see which accounts fund
+withdrawals or compare two saved scenarios.
 
-Use Node.js 26.8.2, Task 3.53.1, Info-ZIP `zip` and `unzip`. No package install,
-account or cloud credentials are needed for offline checks.
+> How would my first five years of retirement change in my saved Earlier
+> Retirement scenario? Show income, spending and projected taxes side by side.
 
-```sh
-task verify
-task claude:package
-```
+## Access and privacy
 
-The package task prints the path and SHA-256 of the ZIP in `artifacts/`.
-For an additional check with Claude Code installed, run
-`claude plugin validate ./claude --profile directory --strict`.
-Local validation does not establish directory acceptance or live connectivity.
+You need WealthAgent Plus or Premium and must be of legal age in Canada
+outside Quebec. Claude and Claude Code require separate permissions.
+For shared plans, both you and the plan owner must enable the same app.
 
-To check discovery in Claude Code, launch `claude --plugin-dir ./claude` and
-inspect the seven namespaced skills and one WealthAgent server in `/mcp`.
-For chat and Cowork, upload the ZIP through the plugin manager and check
-the workflows and connector separately. Follow the [setup guide](claude/README.md)
-only for accounts with preview access.
+When connected, Claude can receive display names and financial details
+from your current and future plans, including eligible shared plans.
+Access is read-only. Forecasts are estimates based on your saved assumptions.
 
-## Refresh the workflows
+[Claude setup and privacy guide](claude/README.md) · [Support](https://wealthagent.ca/contact/) · [Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/)
 
-The MCP server owns the workflow sources. Each release uses a reviewed UTF-8
-JSON export mapping eight relative paths to Markdown. Review changes to the
-seven skills and the tool reference before updating the SHA-256 in
-`scripts/skills.mjs`. Never edit the generated copies directly.
-
-```sh
-task skills:sync -- /absolute/path/to/mcp-skills.json
-task skills:check -- /absolute/path/to/mcp-skills.json
-task verify
-```
-
-Keep the directory path `claude/` stable. Use a new version and a reviewed
-`claude-v<version>` tag for each release. CI validates changes only.
-
-Copyright WealthAgent Inc. All rights reserved. The plugin and brand assets are proprietary.
+Copyright WealthAgent Inc. All rights reserved. The files and brand assets are proprietary.
