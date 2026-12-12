@@ -1,0 +1,22 @@
+{
+  "name": "wealthagent",
+  "displayName": "WealthAgent",
+  "version": "1.1.0",
+  "description": "Review authorized Canadian retirement plans, calculate forecasts from saved assumptions and compare saved scenarios. Read-only access requires WealthAgent Plus or Premium.",
+  "author": {
+    "name": "WealthAgent Inc.",
+    "url": "https://wealthagent.ca/"
+  },
+  "homepage": "https://wealthagent.ca/",
+  "icon": "./assets/wealthagent-icon.png",
+  "privacyPolicyUrl": "https://wealthagent.ca/privacy-policy/",
+  "license": "Proprietary",
+  "keywords": [
+    "retirement",
+    "Canada",
+    "cash flow",
+    "forecasts",
+    "scenarios",
+    "read-only"
+  ]
+}

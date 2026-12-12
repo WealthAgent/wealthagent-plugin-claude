@@ -1,0 +1,26 @@
+version: '3'
+
+tasks:
+  default:
+    cmds: [task --list]
+    silent: true
+  skills:sync:
+    desc: Import reviewed skills (pass -- /absolute/path/to/mcp-skills.json)
+    cmds: ['node scripts/skills.mjs sync {{.CLI_ARGS}}']
+  skills:check:
+    desc: Check reviewed skills and optionally compare a supplied MCP export
+    cmds: ['node scripts/skills.mjs check {{.CLI_ARGS}}']
+  claude:check:
+    desc: Validate the self-contained Claude bundle offline
+    cmds: [node scripts/claude.mjs check]
+  claude:package:
+    desc: Build and inspect a reproducible ZIP for local installation
+    cmds: [node scripts/claude.mjs package]
+  test:
+    desc: Check validation failures, safe imports and archive contents
+    cmds: [node --test tests/*.test.mjs]
+  verify:
+    desc: Validate the distribution and run offline tests
+    cmds:
+      - task: claude:check
+      - task: test
