@@ -30,8 +30,8 @@ export function checkPlugin(directory = root) {
   const { version, description, keywords, ...metadata } = JSON.parse(files.get(manifest));
   assert.deepEqual(metadata, {
     name: 'wealthagent', displayName: 'WealthAgent',
-    author: { name: 'WealthAgent Inc.', url: 'https://wealthagent.ca/' },
-    homepage: 'https://wealthagent.ca/', icon: './' + icon,
+    author: { name: 'WealthAgent Inc.', url: 'https://wealthagent.ca/en-ca/' },
+    homepage: 'https://wealthagent.ca/en-ca/', icon: './' + icon,
     privacyPolicyUrl: 'https://wealthagent.ca/privacy-policy/', license: 'Proprietary',
   }, 'Unexpected plugin metadata or executable component');
   assert(typeof version === 'string' && /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/.test(version), 'Invalid release version');
@@ -43,7 +43,7 @@ export function checkPlugin(directory = root) {
   const readme = files.get('README.md').toString('utf8');
   assert(readme.trim().split(/\s+/).length >= 40 &&
     [endpoint, 'Plus', 'Premium', 'outside Quebec', 'Manage account', 'Connections',
-      'read-only', metadata.privacyPolicyUrl, 'https://wealthagent.ca/contact/', 'https://wealthagent.ca/terms-of-service/']
+      'read-only', metadata.privacyPolicyUrl, 'https://wealthagent.ca/en-ca/contact/', 'https://wealthagent.ca/terms-of-service/']
       .every(term => readme.includes(term)), 'Incomplete listing or disclosures');
   checkSkills(files);
   return { version, files };

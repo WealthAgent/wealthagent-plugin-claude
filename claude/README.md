@@ -20,7 +20,7 @@ estate projections.
 
 ## Access and setup
 
-You need an existing [WealthAgent](https://wealthagent.ca/) account with Plus
+You need an existing [WealthAgent](https://wealthagent.ca/en-ca/) account with Plus
 or Premium access. Premium also lets you review saved recommendations and
 scenario changes. WealthAgent is available to individuals of legal age in
 Canada outside Quebec. Claude's own terms and charges may apply.
@@ -67,4 +67,4 @@ plan revision, period and currency in each answer. Projections are estimates.
 WealthAgent provides self-directed retirement modelling software and does
 not provide financial, investment, tax or legal advice.
 
-[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/contact/)
+[Privacy](https://wealthagent.ca/privacy-policy/) · [Terms](https://wealthagent.ca/terms-of-service/) · [Support](https://wealthagent.ca/en-ca/contact/)

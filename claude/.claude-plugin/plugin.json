@@ -5,9 +5,9 @@
   "description": "Review authorized Canadian retirement plans, calculate forecasts from saved assumptions and compare saved scenarios. Read-only access requires WealthAgent Plus or Premium.",
   "author": {
     "name": "WealthAgent Inc.",
-    "url": "https://wealthagent.ca/"
+    "url": "https://wealthagent.ca/en-ca/"
   },
-  "homepage": "https://wealthagent.ca/",
+  "homepage": "https://wealthagent.ca/en-ca/",
   "icon": "./assets/wealthagent-icon.png",
   "privacyPolicyUrl": "https://wealthagent.ca/privacy-policy/",
   "license": "Proprietary",
