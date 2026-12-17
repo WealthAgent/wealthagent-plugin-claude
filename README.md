@@ -11,8 +11,7 @@ withdrawals or compare two saved scenarios.
 
 ## Access and privacy
 
-You need WealthAgent Plus or Premium and must be of legal age in Canada
-outside Quebec. Claude and Claude Code require separate permissions.
+You need WealthAgent Plus or Premium and must be of legal age in Canada. Claude and Claude Code require separate permissions.
 For shared plans, both you and the plan owner must enable the same app.
 
 When connected, Claude can receive display names and financial details

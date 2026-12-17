@@ -23,7 +23,7 @@ estate projections.
 You need an existing [WealthAgent](https://wealthagent.ca/en-ca/) account with Plus
 or Premium access. Premium also lets you review saved recommendations and
 scenario changes. WealthAgent is available to individuals of legal age in
-Canada outside Quebec. Claude's own terms and charges may apply.
+Canada. Claude's own terms and charges may apply.
 
 For accounts with preview access, follow these steps.
 

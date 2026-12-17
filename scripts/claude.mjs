@@ -40,9 +40,9 @@ export function checkPlugin(directory = root) {
   assert.deepEqual(JSON.parse(files.get('.mcp.json')), {
     mcpServers: { wealthagent: { type: 'http', url: endpoint } },
   }, 'Only the WealthAgent HTTP endpoint is allowed');
-  const readme = files.get('README.md').toString('utf8');
+  const readme = files.get('README.md').toString('utf8').replace(/\s+/g, ' ');
   assert(readme.trim().split(/\s+/).length >= 40 &&
-    [endpoint, 'Plus', 'Premium', 'outside Quebec', 'Manage account', 'Connections',
+    [endpoint, 'Plus', 'Premium', 'legal age in Canada.', 'Manage account', 'Connections',
       'read-only', metadata.privacyPolicyUrl, 'https://wealthagent.ca/en-ca/contact/', 'https://wealthagent.ca/terms-of-service/']
       .every(term => readme.includes(term)), 'Incomplete listing or disclosures');
   checkSkills(files);
