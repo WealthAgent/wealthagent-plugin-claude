@@ -112,6 +112,17 @@ test('archives are byte-identical and contain only the plugin at the ZIP root', 
   const { version } = checkPlugin();
   assert.equal(path.basename(archive), 'wealthagent-claude-' + version + '.zip');
   assert.deepEqual(readFileSync(build(copy.path, temporary.path)), first);
+
+  const previous = process.cwd();
+  try {
+    process.chdir(temporary.path);
+    const relative = build(copy.path, 'dist');
+    assert.equal(path.resolve(relative), path.resolve('dist', path.basename(archive)));
+    assert.deepEqual(readFileSync(relative), first);
+  } finally {
+    process.chdir(previous);
+  }
+
   const files = execFileSync('unzip', ['-Z1', archive], { encoding: 'utf8' }).trim().split('\n');
   assert.deepEqual(files, ['.claude-plugin/plugin.json', '.mcp.json', 'README.md', 'assets/wealthagent-icon.png', ...skills]);
   writeFileSync(path.join(copy.path, '.mcp.json'), '{}');
